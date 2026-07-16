@@ -34,6 +34,11 @@ Los cambios se agrupan en las siguientes categorías:
 - Formato estandarizado de excepciones y respuestas de error según la directiva ADR-004.
 - Archivo Dockerfile de contenedorización y workflow de prueba automatizado (.github/workflows/test.yml).
 
+### Corregido
+
+- Agregado `tests/__init__.py` para solucionar el error de importación `ModuleNotFoundError: No module named 'app'` en los entornos de integración continua (CI) y local.
+- Creado `pytest.ini` para silenciar advertencias de depreciación (`httpx`) y configurar `asyncio_mode = auto`.
+
 ---
 
 <!-- Plantilla para nuevas versiones:
