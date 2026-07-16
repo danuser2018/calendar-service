@@ -19,7 +19,7 @@ Los cambios se agrupan en las siguientes categorías:
 
 ---
 
-## [Sin publicar]
+## [1.0.0] - 2026-07-16
 
 ### Añadido
 
@@ -28,6 +28,11 @@ Los cambios se agrupan en las siguientes categorías:
   desarrollo asistido con IA.
 - Fichero `CHANGELOG.md` con el formato Keep a Changelog v1.1.0 en castellano.
 - Configuración del agente de IA mediante el directorio `.agent` y el enlace simbólico a las skills compartidas del ecosistema.
+- Implementación inicial del microservicio de calendario civil en FastAPI y Pydantic.
+- Base de datos en memoria para carga y consulta rápida offline de festivos desde archivos JSON anuales.
+- Endpoints de salud (`/api/v1/health`), consulta de festivo/año (`/api/v1/holidays`) y próximo festivo (`/api/v1/holidays/next`).
+- Formato estandarizado de excepciones y respuestas de error según la directiva ADR-004.
+- Archivo Dockerfile de contenedorización y workflow de prueba automatizado (.github/workflows/test.yml).
 
 ---
 
